@@ -1,0 +1,14 @@
+{
+  "random_forest": {
+    "accuracy": 0.5185185185185185,
+    "n_estimators": 200,
+    "max_depth": 15
+  },
+  "logistic_regression": {
+    "accuracy": 0.35135135135135137,
+    "max_iter": 1000
+  },
+  "n_samples": 4995,
+  "n_features": 7,
+  "n_classes": 15
+}
